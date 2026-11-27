@@ -1,9 +1,9 @@
 cask "kero" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2026.11.8"
-  sha256 arm:   "86dd1534260d228482c11073ec0afbb23fbccc5636f7732b896d0dbd688e39fd",
-         intel: "e8a2b4155ea91574f21f5ef74d7602c6e75e6b8d1b8db4e2ca6d479ba1ca327b"
+  version "2026.11.9"
+  sha256 arm:   "9c0d3aa96ee955be93463d126b669a7e034227f897d240aace3ee176fc628765",
+         intel: "f5615cac793dc6f507d0f9b08c35d5d8359801ffb28af2cef6fcd8e07e4bcb17"
 
   url "https://github.com/tiramission/kero/releases/download/v#{version}/kero-#{version}-#{arch}.dmg"
   name "Kero"
